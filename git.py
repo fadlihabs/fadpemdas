@@ -102,3 +102,7 @@ for lokasi, detail in data_panen.items():
 
 
 # Commit tambahan untuk keperluan riwayat Git
+
+
+# Perubahan pada branch Baru
+# Digunakan untuk latihan branching dan merging
