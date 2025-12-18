@@ -1,2 +1,2 @@
-"# Tugas Git" 
-Perubahan dari branch MAIN
+# Tugas Git
+Perubahan dari branch MAIN dan BARU
